@@ -1,0 +1,12 @@
+RAMAN PREPROCESSING EXPERIMENT
+====================================
+
+Samples: 233
+Raman features: 751
+Classes: 14
+
+Best preprocessing: SG_First_Derivative_SNV
+Best model: Logistic Regression
+
+CV Balanced Accuracy: 0.874212 +/- 0.050292
+CV Macro F1: 0.862466
